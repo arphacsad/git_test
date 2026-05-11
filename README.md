@@ -1,2 +1,3 @@
 # git_test
-git status
+ 
+ The Odin Project's small practical projects for only learning purpose: 
